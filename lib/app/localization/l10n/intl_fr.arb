@@ -1,0 +1,12 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Démo de localisation",
+  "headline": "Créez des apps Flutter multilingues",
+  "subtitle": "Les fichiers ARB organisent le texte, les chaînes générées sécurisent le code et les extensions de contexte gardent les widgets propres.",
+  "selectedLanguage": "Langue sélectionnée",
+  "welcomeUser": "Bienvenue, {name} !",
+  "itemCount": "{count, plural, =0{Aucune tâche} =1{1 tâche} other{{count} tâches}}",
+  "emptyStateTitle": "Aucun rapport pour le moment",
+  "emptyStateMessage": "Lorsque de nouveaux rapports arriveront, ils apparaîtront ici.",
+  "primaryAction": "Créer un rapport"
+}

@@ -1,0 +1,51 @@
+{
+  "@@locale": "en",
+  "appTitle": "Localization Demo",
+  "@appTitle": {
+    "description": "Title displayed in the app bar."
+  },
+  "headline": "Build multilingual Flutter apps",
+  "@headline": {
+    "description": "Main screen headline."
+  },
+  "subtitle": "ARB files keep UI text organized, generated strings keep code safe, and context extensions keep widgets clean.",
+  "@subtitle": {
+    "description": "Short explanation of the localization approach."
+  },
+  "selectedLanguage": "Selected language",
+  "@selectedLanguage": {
+    "description": "Label above the language selector."
+  },
+  "welcomeUser": "Welcome, {name}!",
+  "@welcomeUser": {
+    "description": "Welcome message with the user's display name.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Asha"
+      }
+    }
+  },
+  "itemCount": "{count, plural, =0{No tasks} =1{1 task} other{{count} tasks}}",
+  "@itemCount": {
+    "description": "Pluralized task count.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "emptyStateTitle": "No reports yet",
+  "@emptyStateTitle": {
+    "description": "Empty state title."
+  },
+  "emptyStateMessage": "When new reports arrive, they will appear here.",
+  "@emptyStateMessage": {
+    "description": "Empty state supporting text."
+  },
+  "primaryAction": "Create report",
+  "@primaryAction": {
+    "description": "Primary action button label."
+  }
+}

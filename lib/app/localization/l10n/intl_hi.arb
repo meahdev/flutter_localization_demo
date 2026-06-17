@@ -1,0 +1,12 @@
+{
+  "@@locale": "hi",
+  "appTitle": "लोकलाइजेशन डेमो",
+  "headline": "बहुभाषी Flutter ऐप बनाएं",
+  "subtitle": "ARB फाइलें UI टेक्स्ट को व्यवस्थित रखती हैं, जनरेटेड स्ट्रिंग्स कोड को सुरक्षित बनाती हैं और context extensions widgets को साफ रखती हैं।",
+  "selectedLanguage": "चुनी गई भाषा",
+  "welcomeUser": "स्वागत है, {name}!",
+  "itemCount": "{count, plural, =0{कोई कार्य नहीं} =1{1 कार्य} other{{count} कार्य}}",
+  "emptyStateTitle": "अभी कोई रिपोर्ट नहीं",
+  "emptyStateMessage": "नई रिपोर्ट आने पर वे यहां दिखाई देंगी।",
+  "primaryAction": "रिपोर्ट बनाएं"
+}
